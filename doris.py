@@ -586,27 +586,41 @@ with open("xmas_list.txt") as file:
         print(x)
 
 
+# Assessment
 
+#file = open("student.txt", "x")
 
+with open("student.txt", "w") as file:
+    file.write("My name is Doris.")
+with open("student.txt", "a") as file:
+    file.write("\nI am learning python")
 
+with open("student.txt") as file:
+    print(file.read())
 
+with open("student.txt") as file:
+    for line in file:
+        print(line)
 
+#file = open("employees.txt", "x")
 
+with open("employees.txt", "w") as file:
+    file.write("lucky")
+    file.write("\nxcel,")
+    file.write("\ngift")
 
+with open("employees.txt", "a") as file:
+    file.write("\nDoris")
 
+with open("employees.txt") as file:
+    for name in file:
+        print(name)
 
-
-
-
-
-
-
-
-
-
-
-
-
+with open("employees.txt") as file:
+    print(file.readline())
+    print(file.readline())
+    print(file.readline())
+    print(file.readline())
 
 
 
