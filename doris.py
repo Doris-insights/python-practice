@@ -517,6 +517,108 @@ else:
     print("not eligible")
 
 
+# file handling in python
+
+file= open("xcel.txt", "a")
+file.write("\nthis is a new line that was added later.")
+file.close()
+
+file = open("xcel.txt")
+print(file.read())
+
+# using with statement
+
+with open("xcel.txt") as file:
+    print(file.read())
+
+with open("xcel.txt") as file:
+    print(file.read(10))
+
+with open("xcel.txt") as file:
+    print(file.readline())
+
+# using loops in file handling
+
+with open("xcel.txt") as file:
+    for x in file:
+        print(x)
+
+with open("xcel.txt", "a") as file:
+    file.write("\nnow the file has more content!")
+
+with open("xcel.txt") as file:
+    print(file.read())
+
+
+with open("xcel.txt", "w") as file:
+    file.write("ooops now i have deleted the content!")
+
+with open("xcel.txt") as file:
+    print(file.read())
+
+# deleting a file
+
+import os
+os.remove("xcel.txt")
+
+# to create a new file
+
+with open("xmas_list.txt", "w") as file:
+    file.write("rice")
+
+# appending the list
+
+with open("xmas_list.txt", "a") as file:
+    file.write("\nmeat")
+
+with open("xmas_list.txt", "a") as file:
+    file.write("\ngroundnut oil")
+
+#open file on a server
+
+file = open("xmas_list.txt")
+print(file.read())
+
+# loops 
+
+with open("xmas_list.txt") as file:
+    for x in file:
+        print(x)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
