@@ -627,7 +627,18 @@ with open("employees.txt") as file:
 
 
 
+import mysql.connector
 
+mydb = mysql.connector.connect(
+    host="127.0.0.1",
+    user="root",
+    password="YOUR_PASSWORD",
+    database="hospital_practice",
+    port=3306
+)
+
+if mydb.is_connected():
+    print("Connected to MySQL successfully!")
 
 
 
